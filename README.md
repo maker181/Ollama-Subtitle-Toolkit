@@ -25,8 +25,12 @@
 ## 🚀 快速開始
 1. 安裝依賴：
    `pip install pysrt requests opencc`
-2. 確保 Ollama 已執行並下載了您需要的模型（如 `qwen2.5:1.5b`）。
+2. 確保 Ollama 已執行並下載了您需要的模型（如 `qwen2.5:1.5b`、'demonbyron/HY-MT1.5-1.8B'、'maternion/hy-mt2:1.8b'、'kaelri/qwen3.5-mt:2b'）。
 3. 執行 `python transrt_ultra.py` 並依照提示輸入路徑。
+
+
+## test 資料夾測試前後文增加比對以利翻譯
+
 
 ## 📄 授權協議
 MIT License
